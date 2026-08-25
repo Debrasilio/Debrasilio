@@ -6,7 +6,7 @@ Você pode conhecer mais sobre minha trajetória e meus projetos no meu perfil d
   <a href="mailto:debrasilio@icloud.com">
     <img alt="E-mail" title="Envie um e-mail" src="https://custom-icon-badges.demolab.com/badge/E--mail-D14836?style=for-the-badge&logo=mention&logoColor=white"/>
   </a>
-  <a href="https://www.instagram.com/SEU_INSTAGRAM" target="_blank">
+  <a href="https://www.instagram.com/debrasilio" target="_blank">
     <img alt="Instagram" title="Siga no Instagram" src="https://custom-icon-badges.demolab.com/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
   <a href="https://github.com/debrasilio?tab=followers">
