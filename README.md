@@ -3,7 +3,7 @@
 Me chamo Denis Brasilio, moro em São Paulo/SP e estou no início da graduação em Análise e Desenvolvimento de Sistemas. Sou apaixonado por tecnologia e focado no desenvolvimento Front-End, com conhecimentos em HTML, CSS, JavaScript e Python. Tenho como objetivo construir projetos práticos para consolidar meus aprendizados e conquistar minha primeira oportunidade no mercado de tecnologia.
 Você pode conhecer mais sobre minha trajetória e meus projetos no meu perfil do LinkedIn: "[Denis Brasilio](https://www.linkedin.com/in/denis-brasilio-a7a8ab423/)".
 <p align="left">
-  <a href="mailto:debrasilio@icloud.com">
+  <a href="mailto:dbrasilio@icloud.com">
     <img alt="E-mail" title="Envie um e-mail" src="https://custom-icon-badges.demolab.com/badge/E--mail-D14836?style=for-the-badge&logo=mention&logoColor=white"/>
   </a>
   <a href="https://www.instagram.com/debrasilio" target="_blank">
